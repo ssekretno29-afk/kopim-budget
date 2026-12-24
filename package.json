@@ -1,6 +1,7 @@
 {
   "dependencies": {
     "grammy": "^1.30.0",
-    "@libsql/client": "^0.14.0"
+    "@libsql/client": "^0.14.0",
+    "@tma.js/init-data": "^1.0.0"
   }
 }
